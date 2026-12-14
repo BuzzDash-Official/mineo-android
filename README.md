@@ -1,19 +1,23 @@
 # Mineo pour Android
 
-Ce dépôt sert uniquement à distribuer les versions de l'application Android **Mineo**, dans l'onglet [Releases](../../releases).
+Minez de la crypto avec votre tablette ou votre téléphone : choisissez votre crypto, collez votre adresse, appuyez sur « Démarrer ».
 
-- **Installer** : sur la tablette ou le téléphone, ouvrez la dernière release, téléchargez `Mineo-<version>.apk`, puis ouvrez le fichier. Android 9 ou plus récent est requis, avec un processeur 64 bits (arm64).
-- **Mises à jour automatiques** : à partir de la version 0.3.2, Mineo vérifie cette page toutes les 6 heures et installe tout seul la nouvelle version. Vous pouvez désactiver cela dans Réglages → Mises à jour. Une mise à jour n'est installée que si elle est signée par la même clé que la version déjà installée.
-- **Ce que fait l'appli** : elle mine avec XMRig 6.27.0, sans modification, seulement quand vous appuyez sur « Démarrer » ou pendant votre planning. Une notification avec un bouton « Arrêter » reste visible pendant tout le minage. L'appli ne demande jamais de phrase de récupération ni de clé privée : seulement votre adresse publique.
-- **Commission** : 1 minute sur 100, Mineo mine pour son créateur (1 %, payé en SOL), quelle que soit la crypto que vous minez. XMRig garde aussi son don habituel de 1 % à ses développeurs. Les deux sont affichés dans l'appli et écrits dans son journal.
+## Installer
 
-Chaque release contient :
+1. Ouvrez la dernière version dans [Releases](../../releases).
+2. Téléchargez `Mineo-<version>.apk`, puis ouvrez le fichier.
 
-- `Mineo-<version>.apk` : l'application ;
-- `mineo-android.json` : l'annonce lue par l'application (numéro de version, adresse de l'APK, taille, empreinte SHA-256, nouveautés).
+Android 9 ou plus récent, processeur 64 bits.
+
+## Mises à jour
+
+Mineo se met à jour tout seul. Vous pouvez le désactiver dans Réglages → Mises à jour.
+
+## Bon à savoir
+
+- Mineo ne demande jamais de phrase de récupération ni de clé privée : seulement votre adresse publique.
+- Frais du logiciel : 2 % du temps de calcul au total, dont 1 % pour XMRig, le moteur de minage. Détails dans l'onglet Infos de l'appli.
 
 ## Licences
 
-- XMRig : © XMRig et SChernykh, sous GPL-3.0. Code source de la version incluse : https://github.com/xmrig/xmrig/tree/v6.27.0
-- libuv : licence MIT.
-- Son des gains : « Cash Register Purchase » de Zott820 (https://freesound.org/s/209578/), domaine public (CC0).
+XMRig (GPL-3.0, [code source](https://github.com/xmrig/xmrig/tree/v6.27.0)) · libuv (MIT) · son « Cash Register Purchase » de Zott820 (CC0).
